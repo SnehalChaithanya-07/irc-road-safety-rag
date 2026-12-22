@@ -1,0 +1,41 @@
+# All settings for the RAG project live here.
+
+chunking:
+  max_words: 150          # best in eval/results.md (compared 150 / 300 / 500)
+  overlap_words: 40       # only used when one clause is longer than max_words
+
+embeddings:
+  model: BAAI/bge-small-en-v1.5      # small ONNX model, runs on CPU via fastembed
+  query_prefix: "Represent this sentence for searching relevant passages: "
+
+retrieval:
+  mode: hybrid            # vector | bm25 | hybrid
+  top_k: 5
+  candidates: 30          # per retriever before fusion
+  rrf_k: 60               # reciprocal-rank-fusion constant
+  vector_weight: 1.0
+  bm25_weight: 1.0
+  # "not found" warning: shown when the best vector similarity is below this.
+  # Calibrated at chunk size 150 (eval/results.md): best cut-off 0.64, but answerable and off-topic
+  # scores overlap (lowest answerable 0.66, highest off-topic 0.69). Treat it as a hint only.
+  min_vector_score: 0.64
+
+compliance:
+  evidence_chunk_words: 300   # larger chunks give the checker more clause context than the 150-word Q&A index
+  evidence_k: 4
+
+answer:
+  provider: langchain     # none = retrieval-only.  langchain = LangChain chain + local Ollama model.  ollama = same model, plain HTTP call
+  ollama_model: qwen2.5:3b
+  ollama_url: http://localhost:11434
+  num_ctx: 4096
+  timeout_s: 300
+  max_context_chunks: 5
+
+# Values copied from the road-safety pipeline (Combined/combined_code.py) so the compliance
+# checker can compare them with the IRC books. Edit here, not in the pipeline.
+pipeline:
+  irc_min_sign_height_m: 2.0        # IRC_MIN_HEIGHT        (combined_code.py:130)
+  design_speed_kmh: 80              # DESIGN_SPEED_KMH      (combined_code.py:131)
+  min_lane_width_m: 3.5             # lane-width threshold you pass into the pipeline (WIDTH_THRESHOLD)
+  min_curve_radius_m: 400.0         # radius_threshold default in app.py

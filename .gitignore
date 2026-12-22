@@ -1,0 +1,23 @@
+# Python / environments
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets - never commit
+.env
+
+# The IRC books and everything derived from their text stay out of the repo
+# (copyright). Rebuild them locally - see data/README.md.
+data/pdfs/*
+data/ocr/*
+data/processed/*
+data/index/*
+!data/pdfs/.gitkeep
+!data/ocr/.gitkeep
+!data/processed/.gitkeep
+!data/index/.gitkeep
+
+# Logs / editor noise
+*.log
+.vscode/
+.idea/

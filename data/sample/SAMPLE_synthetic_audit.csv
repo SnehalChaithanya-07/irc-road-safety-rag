@@ -1,0 +1,97 @@
+Timestamp (sec),Expected Total Lanes,Centre Lanes Detected,Shoulder Lanes Detected,Lane Integrity Status,Kerb Available,Crash Barrier Available,Radius of Curvature (m),Curvature Severity,Tracked Lane Widths (m),Traffic Signs [ID|Class|Height|Dist]
+0.0,2,1,2,STATUS: All Features Intact,YES,YES,2957.25,SAFE,3.59 | 3.64,None
+1.0,2,1,2,STATUS: All Features Intact,YES,YES,1825.96,SAFE,3.62 | 3.61,None
+2.0,2,1,2,STATUS: All Features Intact,YES,YES,1761.00,SAFE,3.62 | 3.57,None
+3.0,2,1,2,STATUS: All Features Intact,YES,YES,3451.41,SAFE,3.58 | 3.58,None
+4.0,2,1,2,STATUS: All Features Intact,YES,YES,3410.34,SAFE,3.65 | 3.58,None
+5.0,2,1,2,STATUS: All Features Intact,YES,YES,2504.58,SAFE,3.63 | 3.66,ID:1|Speed Limit 60|H:2.35m|D:60.0m
+6.0,2,1,2,STATUS: All Features Intact,YES,YES,3285.06,SAFE,3.67 | 3.57,ID:1|Speed Limit 60|H:2.37m|D:56.5m
+7.0,2,1,2,STATUS: All Features Intact,YES,YES,2803.24,SAFE,3.58 | 3.58,ID:1|Speed Limit 60|H:2.34m|D:53.0m
+8.0,2,1,2,STATUS: All Features Intact,YES,YES,5172.57,SAFE,3.59 | 3.63,ID:1|Speed Limit 60|H:2.36m|D:49.5m
+9.0,2,1,2,STATUS: All Features Intact,YES,YES,3175.79,SAFE,3.62 | 3.58,ID:1|Speed Limit 60|H:2.32m|D:46.0m
+10.0,2,1,2,MISSING: Kerb,NO,YES,2426.81,SAFE,3.64 | 3.61,ID:1|Speed Limit 60|H:2.34m|D:42.5m
+11.0,2,1,2,MISSING: Kerb,NO,YES,4135.03,SAFE,3.62 | 3.60,ID:1|Speed Limit 60|H:2.37m|D:39.0m
+12.0,2,1,2,MISSING: Kerb,NO,YES,4645.47,SAFE,3.59 | 3.63,ID:1|Speed Limit 60|H:2.35m|D:35.5m
+13.0,2,1,2,MISSING: Kerb,NO,YES,5438.12,SAFE,3.64 | 3.60,ID:1|Speed Limit 60|H:2.38m|D:32.0m
+14.0,2,1,2,MISSING: Kerb,NO,YES,2031.30,SAFE,3.61 | 3.65,ID:1|Speed Limit 60|H:2.33m|D:28.5m
+15.0,2,1,2,STATUS: All Features Intact,YES,YES,3700.33,SAFE,3.57 | 3.64,ID:1|Speed Limit 60|H:2.37m|D:25.0m
+16.0,2,1,2,STATUS: All Features Intact,YES,YES,4078.62,SAFE,3.66 | 3.60,ID:1|Speed Limit 60|H:2.36m|D:21.5m
+17.0,2,1,2,STATUS: All Features Intact,YES,YES,4174.66,SAFE,3.63 | 3.62,ID:1|Speed Limit 60|H:2.37m|D:18.0m
+18.0,2,1,2,STATUS: All Features Intact,YES,YES,5751.06,SAFE,3.62 | 3.64,ID:1|Speed Limit 60|H:2.32m|D:14.5m
+19.0,2,1,2,STATUS: All Features Intact,YES,YES,4656.71,SAFE,3.63 | 3.67,None
+20.0,2,1,2,STATUS: All Features Intact,YES,YES,5198.66,SAFE,3.26 | 3.27,None
+21.0,2,1,2,STATUS: All Features Intact,YES,YES,4508.94,SAFE,3.23 | 3.28,None
+22.0,2,1,2,STATUS: All Features Intact,YES,YES,2256.22,SAFE,3.24 | 3.24,None
+23.0,2,1,2,STATUS: All Features Intact,YES,YES,4957.05,SAFE,3.24 | 3.25,None
+24.0,2,1,2,STATUS: All Features Intact,YES,YES,3259.27,SAFE,3.32 | 3.24,None
+25.0,2,1,2,STATUS: All Features Intact,YES,YES,3521.34,SAFE,3.28 | 3.32,None
+26.0,2,1,2,STATUS: All Features Intact,YES,YES,5186.76,SAFE,3.32 | 3.26,None
+27.0,2,1,2,STATUS: All Features Intact,YES,YES,3368.83,SAFE,3.27 | 3.32,None
+28.0,2,1,2,STATUS: All Features Intact,YES,YES,5809.79,SAFE,3.25 | 3.25,None
+29.0,2,1,2,STATUS: All Features Intact,YES,YES,2543.81,SAFE,3.25 | 3.28,None
+30.0,2,1,2,STATUS: All Features Intact,YES,YES,4151.06,SAFE,3.26 | 3.23,ID:2|Pedestrian Crossing|H:1.72m|D:55.0m
+31.0,2,1,2,STATUS: All Features Intact,YES,YES,3161.64,SAFE,3.29 | 3.33,ID:2|Pedestrian Crossing|H:1.73m|D:51.5m
+32.0,2,1,2,STATUS: All Features Intact,YES,YES,3819.71,SAFE,3.29 | 3.30,ID:2|Pedestrian Crossing|H:1.69m|D:48.0m
+33.0,2,1,2,STATUS: All Features Intact,YES,YES,5547.90,SAFE,3.31 | 3.32,ID:2|Pedestrian Crossing|H:1.74m|D:44.5m
+34.0,2,1,2,STATUS: All Features Intact,YES,YES,3265.71,SAFE,3.27 | 3.24,ID:2|Pedestrian Crossing|H:1.73m|D:41.0m
+35.0,2,1,2,STATUS: All Features Intact,YES,YES,1780.12,SAFE,3.24 | 3.25,ID:2|Pedestrian Crossing|H:1.70m|D:37.5m
+36.0,2,1,2,STATUS: All Features Intact,YES,YES,3030.24,SAFE,3.24 | 3.23,ID:2|Pedestrian Crossing|H:1.70m|D:34.0m
+37.0,2,1,2,STATUS: All Features Intact,YES,YES,1956.59,SAFE,3.27 | 3.23,ID:2|Pedestrian Crossing|H:1.74m|D:30.5m
+38.0,2,1,2,STATUS: All Features Intact,YES,YES,4263.31,SAFE,3.24 | 3.26,ID:2|Pedestrian Crossing|H:1.71m|D:27.0m
+39.0,2,1,2,STATUS: All Features Intact,YES,YES,3138.74,SAFE,3.58 | 3.65,ID:2|Pedestrian Crossing|H:1.75m|D:23.5m
+40.0,2,1,2,MISSING: Crash Barrier,YES,NO,3596.95,SAFE,3.62 | 3.58,ID:2|Pedestrian Crossing|H:1.70m|D:20.0m
+41.0,2,1,2,MISSING: Crash Barrier,YES,NO,3041.86,SAFE,3.60 | 3.65,ID:2|Pedestrian Crossing|H:1.70m|D:16.5m
+42.0,2,1,2,MISSING: Crash Barrier,YES,NO,1603.93,SAFE,3.67 | 3.62,ID:2|Pedestrian Crossing|H:1.70m|D:13.0m
+43.0,2,1,2,MISSING: Crash Barrier,YES,NO,3944.28,SAFE,3.57 | 3.62,ID:2|Pedestrian Crossing|H:1.75m|D:9.5m
+44.0,2,1,2,MISSING: Crash Barrier,YES,NO,5384.96,SAFE,3.64 | 3.60,ID:2|Pedestrian Crossing|H:1.71m|D:6.0m
+45.0,2,1,2,MISSING: Crash Barrier,YES,NO,2251.69,SAFE,3.65 | 3.62,None
+46.0,2,1,2,MISSING: Crash Barrier,YES,NO,5005.75,SAFE,3.60 | 3.59,None
+47.0,2,1,2,MISSING: Crash Barrier,YES,NO,5151.80,SAFE,3.67 | 3.66,None
+48.0,2,1,2,MISSING: Crash Barrier,YES,NO,5127.35,SAFE,3.65 | 3.64,None
+49.0,2,1,2,MISSING: Crash Barrier,YES,NO,2520.33,SAFE,3.62 | 3.61,None
+50.0,2,1,2,MISSING: Crash Barrier,YES,NO,1630.41,SAFE,3.57 | 3.60,None
+51.0,2,1,2,MISSING: Crash Barrier,YES,NO,2666.28,SAFE,3.64 | 3.67,None
+52.0,2,1,2,MISSING: Crash Barrier,YES,NO,3512.52,SAFE,3.66 | 3.67,None
+53.0,2,1,2,MISSING: Crash Barrier,YES,NO,5797.50,SAFE,3.61 | 3.59,None
+54.0,2,1,2,MISSING: Crash Barrier,YES,NO,2520.81,SAFE,3.59 | 3.59,None
+55.0,2,1,2,MISSING: Crash Barrier,YES,NO,448.57,SAFE,3.66 | 3.65,None
+56.0,2,1,2,MISSING: Crash Barrier,YES,NO,421.10,SAFE,3.64 | 3.65,None
+57.0,2,1,2,MISSING: Crash Barrier,YES,NO,346.11,DANGEROUS,3.64 | 3.66,None
+58.0,2,1,2,MISSING: Crash Barrier,YES,NO,478.64,SAFE,3.65 | 3.62,None
+59.0,2,1,2,MISSING: Crash Barrier,YES,NO,363.92,DANGEROUS,3.65 | 3.60,None
+60.0,2,1,2,MISSING: Crash Barrier,YES,NO,482.16,SAFE,3.67 | 3.61,ID:3|Sharp Curve Ahead|H:2.17m|D:50.0m
+61.0,2,1,2,STATUS: All Features Intact,YES,YES,509.89,SAFE,3.64 | 3.59,ID:3|Sharp Curve Ahead|H:2.16m|D:46.5m
+62.0,2,1,2,STATUS: All Features Intact,YES,YES,358.72,DANGEROUS,3.66 | 3.65,ID:3|Sharp Curve Ahead|H:2.16m|D:43.0m
+63.0,2,1,2,STATUS: All Features Intact,YES,YES,487.04,SAFE,3.67 | 3.64,ID:3|Sharp Curve Ahead|H:2.17m|D:39.5m
+64.0,2,1,2,STATUS: All Features Intact,YES,YES,434.25,SAFE,3.58 | 3.57,ID:3|Sharp Curve Ahead|H:2.21m|D:36.0m
+65.0,2,1,2,STATUS: All Features Intact,YES,YES,453.44,SAFE,3.62 | 3.66,ID:3|Sharp Curve Ahead|H:2.18m|D:32.5m
+66.0,2,1,2,STATUS: All Features Intact,YES,YES,495.63,SAFE,3.65 | 3.59,ID:3|Sharp Curve Ahead|H:2.17m|D:29.0m
+67.0,2,1,2,STATUS: All Features Intact,YES,YES,385.66,DANGEROUS,3.59 | 3.63,ID:3|Sharp Curve Ahead|H:2.17m|D:25.5m
+68.0,2,1,2,STATUS: All Features Intact,YES,YES,409.61,SAFE,3.58 | 3.66,ID:3|Sharp Curve Ahead|H:2.17m|D:22.0m
+69.0,2,1,2,STATUS: All Features Intact,YES,YES,417.05,SAFE,3.63 | 3.66,ID:3|Sharp Curve Ahead|H:2.18m|D:18.5m
+70.0,2,1,2,STATUS: All Features Intact,YES,YES,504.37,SAFE,3.62 | 3.62,ID:3|Sharp Curve Ahead|H:2.18m|D:15.0m
+71.0,2,1,2,STATUS: All Features Intact,YES,YES,333.55,DANGEROUS,3.61 | 3.59,ID:3|Sharp Curve Ahead|H:2.15m|D:11.5m
+72.0,2,1,2,STATUS: All Features Intact,YES,YES,481.84,SAFE,3.59 | 3.62,ID:3|Sharp Curve Ahead|H:2.19m|D:8.0m
+73.0,2,1,2,STATUS: All Features Intact,YES,YES,435.73,SAFE,3.60 | 3.62,ID:3|Sharp Curve Ahead|H:2.18m|D:4.5m
+74.0,2,1,2,STATUS: All Features Intact,YES,YES,479.01,SAFE,3.58 | 3.63,ID:3|Sharp Curve Ahead|H:2.16m|D:1.0m
+75.0,2,1,2,STATUS: All Features Intact,YES,YES,382.61,DANGEROUS,3.65 | 3.62,None
+76.0,2,1,2,STATUS: All Features Intact,YES,YES,436.73,SAFE,3.65 | 3.66,None
+77.0,2,1,2,STATUS: All Features Intact,YES,YES,414.22,SAFE,3.63 | 3.62,None
+78.0,2,1,2,STATUS: All Features Intact,YES,YES,427.31,SAFE,3.64 | 3.62,None
+79.0,2,1,2,STATUS: All Features Intact,YES,YES,3899.78,SAFE,3.62 | 3.66,None
+80.0,2,1,2,STATUS: All Features Intact,YES,YES,4646.48,SAFE,3.66 | 3.66,ID:4|No Overtaking|H:2.04m|D:45.0m
+81.0,2,1,2,STATUS: All Features Intact,YES,YES,4017.81,SAFE,3.66 | 3.65,ID:4|No Overtaking|H:2.03m|D:41.5m
+82.0,2,1,2,STATUS: All Features Intact,YES,YES,2047.30,SAFE,3.61 | 3.58,ID:4|No Overtaking|H:2.03m|D:38.0m
+83.0,2,1,2,STATUS: All Features Intact,YES,YES,1829.04,SAFE,3.64 | 3.65,ID:4|No Overtaking|H:2.07m|D:34.5m
+84.0,2,1,2,STATUS: All Features Intact,YES,YES,2195.01,SAFE,3.64 | 3.64,ID:4|No Overtaking|H:2.03m|D:31.0m
+85.0,2,1,2,STATUS: All Features Intact,YES,YES,5472.75,SAFE,3.67 | 3.59,ID:4|No Overtaking|H:2.08m|D:27.5m
+86.0,2,1,2,STATUS: All Features Intact,YES,YES,3292.16,SAFE,3.62 | 3.67,ID:4|No Overtaking|H:2.07m|D:24.0m
+87.0,2,1,2,STATUS: All Features Intact,YES,YES,2226.60,SAFE,3.61 | 3.62,ID:4|No Overtaking|H:2.04m|D:20.5m
+88.0,2,1,2,STATUS: All Features Intact,YES,YES,2380.85,SAFE,3.60 | 3.64,ID:4|No Overtaking|H:2.02m|D:17.0m
+89.0,2,1,2,STATUS: All Features Intact,YES,YES,3993.23,SAFE,3.61 | 3.57,ID:4|No Overtaking|H:2.04m|D:13.5m
+90.0,2,1,2,STATUS: All Features Intact,YES,YES,4307.67,SAFE,3.62 | 3.58,ID:4|No Overtaking|H:2.08m|D:10.0m
+91.0,2,1,2,STATUS: All Features Intact,YES,YES,5047.63,SAFE,3.67 | 3.58,None
+92.0,2,1,2,STATUS: All Features Intact,YES,YES,2695.04,SAFE,3.57 | 3.65,None
+93.0,2,1,2,STATUS: All Features Intact,YES,YES,2717.01,SAFE,3.58 | 3.61,None
+94.0,2,1,2,STATUS: All Features Intact,YES,YES,5601.36,SAFE,3.65 | 3.60,None
+95.0,2,1,2,STATUS: All Features Intact,YES,YES,2172.16,SAFE,3.66 | 3.63,None

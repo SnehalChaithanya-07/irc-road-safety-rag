@@ -1,0 +1,12 @@
+pymupdf
+numpy
+pandas
+openpyxl               # reading .xlsx audit exports
+pyyaml
+rank-bm25
+fastembed
+chromadb
+streamlit
+rapidocr-onnxruntime    # only for OCR passes (IRC:38 scan, image-only tables)
+langchain-core          # LangChain layer (src/lc.py)
+langchain-ollama

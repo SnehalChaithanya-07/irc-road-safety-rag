@@ -1,0 +1,34 @@
+{"id":"q01","q":"What spacing should green road studs have for crossable continuity lines at slip roads?","codes":["IRC:35-2015"],"must":["green colour road studs","8 m spacing"]}
+{"id":"q02","q":"How wide are the black and white chequered bands marked on speed breakers?","codes":["IRC:35-2015"],"must":["500 mm width"]}
+{"id":"q03","q":"What is the maximum height of the triangular marking on a speed hump?","codes":["IRC:35-2015"],"must":["1850 mm"]}
+{"id":"q04","q":"How many bars make up one set of thermoplastic bar marking and how wide is each bar?","codes":["IRC:35-2015"],"must":["6 bars of 300 mm"]}
+{"id":"q05","q":"Beyond what pedestrian crossing length is a refuge island required, and how wide must it be?","codes":["IRC:35-2015"],"must":["10.5 m","1.2 m width"]}
+{"id":"q06","q":"What is the maximum height of kerbs that pedestrians have to mount at a crossing?","codes":["IRC:35-2015"],"must":["never be more than 50 mm"]}
+{"id":"q07","q":"Within what range should the width of through lanes lie at grade separated junctions?","codes":["IRC:35-2015"],"must":["3.65 m","2.5 m"]}
+{"id":"q08","q":"Should raised edge line markings be provided on curves of radius less than 1000 m?","codes":["IRC:35-2015"],"must":["radii less than 1000 m","raised edge line"]}
+{"id":"q09","q":"How high above the paved surface is the bottom edge of mandatory signs on traffic islands mounted?","codes":["IRC:67-2012"],"must":["1000 mm above the paved surface"]}
+{"id":"q10","q":"What is the minimum spacing between signs along the same road section based on the 85th percentile speed?","codes":["IRC:67-2012"],"must":["0.6*V"]}
+{"id":"q11","q":"How far from the carriageway or paved shoulder edge should a ground mounted sign be placed?","codes":["IRC:67-2012"],"must":["600 mm to 3 m"]}
+{"id":"q12","q":"How far must a roadside sign be from a kerb?","codes":["IRC:67-2012"],"must":["300 mm away from kerb"]}
+{"id":"q13","q":"How far from the nearest traffic lane should gantry sign columns preferably be mounted?","codes":["IRC:67-2012"],"must":["7 m or more from the nearest traffic lane"]}
+{"id":"q14","q":"How far before a steep upgrade should the steep ascent warning sign be placed?","codes":["IRC:67-2012"],"must":["30 m before a steep upgrade"]}
+{"id":"q15","q":"What is a road safety audit?","codes":["IRC:SP:88-2010"],"must":["formal procedure for assessing accident potential"]}
+{"id":"q16","q":"Why is access control important in road safety?","codes":["IRC:SP:88-2010"],"must":["potential for conflict and accidents"]}
+{"id":"q17","q":"What spacing should forgiving type delineator posts have on the outer edge of curves of radius 751 m to 1200 m?","codes":["IRC:SP:84-2014"],"must":["751 m","40 m spacing"]}
+{"id":"q18","q":"What minimum haunch size is required at the corners of a box section?","codes":["IRC:SP:84-2014"],"must":["300 mm (horizontal) and 150 mm (vertical)"]}
+{"id":"q19","q":"What is the maximum lateral distance allowed between a raised kerb face and a W-beam barrier?","codes":["IRC:SP:84-2014"],"must":["vertical face of raised kerb"]}
+{"id":"q20","q":"What is the minimum width of a depressed median in plain and rolling terrain?","codes":["IRC:73-2023"],"must":["7.0 m in plain and rolling terrain"]}
+{"id":"q21","q":"How wide are the edge strips next to the carriageway on the side of a depressed median?","codes":["IRC:73-2023"],"must":["0.6 m wide"]}
+{"id":"q22","q":"What transition is needed where the median width changes on a multi-lane highway?","codes":["IRC:73-2023"],"must":["transition of 1 in 50"]}
+{"id":"q23","q":"What is the minimum width of a divider or median on a divided highway?","codes":["IRC:73-2023"],"must":["1.50-meter-wide divider/median"]}
+{"id":"q24","q":"What time gap is sufficient for a standard car to cross from a minor road on a two-lane highway?","codes":["IRC:73-2023"],"must":["time gap of 8 seconds"]}
+{"id":"q25","q":"What taper is used where a carriageway changes from narrower to wider?","codes":["IRC:73-2023"],"must":["taper of 1 in 15","1 in 20"]}
+{"id":"q26","q":"Is visibility a problem on valley curves during the day?","codes":["IRC:SP:23-1993"],"must":["visibility is not a problem during day time"]}
+{"id":"q27","q":"What should the vertical alignment of a road provide?","codes":["IRC:SP:23-1993"],"must":["smooth longitudinal profile"]}
+{"id":"q28","q":"What factors govern the minimum radius of a horizontal curve?","codes":["IRC:73-2023","IRC:38-1988"],"must":["minimum curve radii are governed by"]}
+{"id":"u01","q":"What is the capital of France?","codes":[],"must":[]}
+{"id":"u02","q":"What is the penalty for drunk driving under the Motor Vehicles Act?","codes":[],"must":[]}
+{"id":"u03","q":"What is the recommended tyre pressure for heavy trucks?","codes":[],"must":[]}
+{"id":"u04","q":"Which YOLO version gives the best lane detection accuracy?","codes":[],"must":[]}
+{"id":"u05","q":"How do I bake a chocolate cake?","codes":[],"must":[]}
+{"id":"u06","q":"What is the market price of bitumen per tonne today?","codes":[],"must":[]}
